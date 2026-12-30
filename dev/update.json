@@ -1,1 +1,21 @@
-
+{
+  "policyVersion": 1,
+  "latestVersionCode": 2,
+  "minSupportedVersionCode": 1,
+  "updateTitle": "Update Available!",
+  "updateMessage": "A new version of Arrow Maze Dev is ready. Explore the latest improvements and fixes.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.creatikdesigns.arrowmaze.dev",
+  "releaseNotes": {
+    "newFeatures": [
+      "Remote update policy is now connected.",
+      "Release notes can be updated without changing the APK."
+    ],
+    "improvements": [
+      "Improved update system reliability.",
+      "Enhanced update screen experience."
+    ],
+    "bugFixes": [
+      "Fixed update policy configuration issues."
+    ]
+  }
+}
