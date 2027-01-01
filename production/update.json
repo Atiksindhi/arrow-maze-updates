@@ -1,13 +1,20 @@
 {
   "policyVersion": 1,
-  "latestVersionCode": 1,
+  "latestVersionCode": 2,
   "minSupportedVersionCode": 1,
-  "updateTitle": "Update Available!",
-  "updateMessage": "A new version of Arrow Maze is available.",
+  "updateTitle": "Update Available! 🧩",
+  "updateMessage": "A new version of Arrow Maze is available. Update now for an improved gaming experience!",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.creatikdesigns.arrowmaze",
   "releaseNotes": {
     "newFeatures": [],
-    "improvements": [],
-    "bugFixes": []
+    "improvements": [
+      "Improved overall game stability and performance.",
+      "Improved game progress saving and data persistence.",
+      "Enhanced the overall gameplay experience."
+    ],
+    "bugFixes": [
+      "Fixed various bugs and gameplay issues.",
+      "Resolved issues affecting game reliability."
+    ]
   }
 }
